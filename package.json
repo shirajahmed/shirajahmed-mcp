@@ -1,0 +1,22 @@
+{
+  "name": "shirajahmed-mcp",
+  "version": "1.0.0",
+  "description": "Public Streamable HTTP MCP server for shirajahmed.com — 20 runnable tools, 4 resources, 58 free tool discovery & 80 portfolio projects.",
+  "homepage": "https://shirajahmed.com/api/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shirajahmed/shirajahmed-mcp.git"
+  },
+  "author": "Shiraj Ahmed Laskar <shirajahmedlaskar@gmail.com>",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "developer-tools",
+    "ai-tools",
+    "rag",
+    "shopify",
+    "seo",
+    "portfolio"
+  ]
+}
