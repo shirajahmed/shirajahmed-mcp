@@ -2,6 +2,14 @@
   "name": "shirajahmed-mcp",
   "version": "1.0.0",
   "description": "Public Streamable HTTP MCP server for shirajahmed.com — 20 runnable tools, 4 resources, 58 free tool discovery & 80 portfolio projects.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "shirajahmed-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
   "homepage": "https://shirajahmed.com/api/mcp",
   "repository": {
     "type": "git",
